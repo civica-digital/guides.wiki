@@ -1,5 +1,3 @@
-# MongoDB en instancia de Amazon EC2
-
 Para crear una instancia de Amazon dedicada exclusivamente a correr una base de datos mongoDB de alto rendimiento, es necesario seguir estos pasos:
 
 1. Crear una nueva instancia de EC2 mínimo de tamaño `m4.large`. Esto asegurará que la instancia sea `EBS-optimized`, es decir, que tenga mayor rendimiento al escribir datos a los volúmenes de almacenamiento.
